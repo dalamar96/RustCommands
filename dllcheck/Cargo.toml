@@ -1,0 +1,8 @@
+[package]
+name = "dllcheck"
+version = "0.1.0"
+edition = "2021"
+description = "Find the DLLs a program needs but cannot load"
+
+[dependencies]
+winkit = { path = "../winkit" }

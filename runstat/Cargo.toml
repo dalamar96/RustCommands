@@ -1,0 +1,9 @@
+[package]
+name = "runstat"
+version = "0.1.0"
+edition = "2021"
+description = "Run a program and report time, memory, disk use and exit code"
+
+[dependencies]
+dirscan = { path = "../dirscan" }
+winkit = { path = "../winkit" }

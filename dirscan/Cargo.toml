@@ -1,0 +1,7 @@
+[package]
+name = "dirscan"
+version = "0.1.0"
+edition = "2021"
+description = "Folder scanning shared by the command line tools"
+
+[dependencies]

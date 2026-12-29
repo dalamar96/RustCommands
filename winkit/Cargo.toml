@@ -1,0 +1,7 @@
+[package]
+name = "winkit"
+version = "0.1.0"
+edition = "2021"
+description = "Processes, colors and argument handling shared by the command line tools"
+
+[dependencies]

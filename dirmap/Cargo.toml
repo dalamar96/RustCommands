@@ -1,0 +1,8 @@
+[package]
+name = "dirmap"
+version = "0.1.0"
+edition = "2021"
+description = "Draw a treemap of disk usage in the terminal"
+
+[dependencies]
+dirscan = { path = "../dirscan" }

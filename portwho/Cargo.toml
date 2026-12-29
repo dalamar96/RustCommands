@@ -1,0 +1,8 @@
+[package]
+name = "portwho"
+version = "0.1.0"
+edition = "2021"
+description = "Show which program is using a network port"
+
+[dependencies]
+winkit = { path = "../winkit" }

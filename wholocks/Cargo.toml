@@ -1,0 +1,8 @@
+[package]
+name = "wholocks"
+version = "0.1.0"
+edition = "2021"
+description = "Show which programs have a file or folder open"
+
+[dependencies]
+winkit = { path = "../winkit" }

@@ -1,0 +1,9 @@
+[package]
+name = "dirdiff"
+version = "0.1.0"
+edition = "2021"
+description = "Compare two folders"
+
+[dependencies]
+dirscan = { path = "../dirscan" }
+winkit = { path = "../winkit" }
