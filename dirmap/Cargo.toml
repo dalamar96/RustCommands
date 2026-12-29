@@ -2,6 +2,7 @@
 name = "dirmap"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Draw a treemap of disk usage in the terminal"
 
 [dependencies]

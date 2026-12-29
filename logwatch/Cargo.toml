@@ -2,6 +2,7 @@
 name = "logwatch"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Follow log files with colors, filters and grouping"
 
 [dependencies]

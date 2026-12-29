@@ -2,6 +2,7 @@
 name = "dirwatch"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Show file changes in a folder as they happen"
 
 [dependencies]

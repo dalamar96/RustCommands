@@ -2,6 +2,7 @@
 name = "winkit"
 version = "0.1.0"
 edition = "2021"
+license = "MIT"
 description = "Processes, colors and argument handling shared by the command line tools"
 
 [dependencies]
